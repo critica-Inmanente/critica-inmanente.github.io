@@ -40,8 +40,8 @@ resumen: >-
   esotérico» de Rogelio Regalado Mujica, quien tradujo y cuidó la edición en
   español.
 resumen_en: >-
-  Edited volume, edited by Samir Gandesha, that examines the contemporary rise
-  of the authoritarian right through Critical Theory, psychoanalysis, the
+  Collective volume, edited by Samir Gandesha, that examines the contemporary
+  rise of the authoritarian right through Critical Theory, psychoanalysis, the
   critique of the value form and postcolonial studies. Its thesis is that
   fascism is not returning: it persists as a spectre inscribed in the crisis of
   capitalism and of the liberal order. It brings together work by Ingo Schmidt,
