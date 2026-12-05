@@ -25,6 +25,7 @@ datos_en: >-
 editorial: Benemérita Universidad Autónoma de Puebla
 isbn:
   - 978-968-9744-98-6
+portada: /assets/uploads/portada-espectros-del-fascismo.jpg
 idioma: es
 acceso: Texto completo
 ambito: Producción de integrantes
